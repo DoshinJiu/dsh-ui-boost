@@ -32,10 +32,10 @@ DSH Web 界面的常驻优化插件（持久客户端插件，非会话动态插
 
 ```sh
 # 本地开发安装（pnpm link 协议）
-dsh plugin --profile web add link:D:\dsh\ui-boost
+dsh plugin --profile web add link:D:\dsh\dsh-ui-boost\repo
 
 # 升级（代码改动后重新执行一次即可刷新链接内容）
-dsh plugin --profile web add link:D:\dsh\ui-boost
+dsh plugin --profile web add link:D:\dsh\dsh-ui-boost\repo
 
 # 卸载
 dsh plugin --profile web remove dsh-ui-boost
